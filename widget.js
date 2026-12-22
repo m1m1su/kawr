@@ -201,6 +201,9 @@ var kawr = (function () {
 	function widgetDepLoad(file, then) {
 		var script = document.createElement("script");
 		script.src = widgetFolder + file;
+		if (file == "members.js") {
+			script.src += "?" + Date.now();
+		}
 		script.onload = script.onerror = then;
 		document.head.appendChild(script);
 	}
