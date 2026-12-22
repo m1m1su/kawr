@@ -26,7 +26,6 @@ var kawr = (function () {
 		.kawr-hit{display:block;padding:0 6px;color:#0a2a66;font-size:10px;line-height:17px;text-decoration:none;white-space:nowrap}
 		.kawr-hit:hover{background:#e3eef7}
 		.kawr-orange .kawr-btn:hover{background:#fff;color:#e8830c} .kawr-blue .kawr-btn:hover{background:#005a88} .kawr-green .kawr-btn:hover{background:#fff;color:#14bf96}
-		.kawr-off .kawr-btn{background:#fff;color:#e8830c} .kawr-off .kawr-btn:hover{background:#e8830c;color:#fff}
 	}
 </style>
 <div class="kawr-banner">
@@ -66,7 +65,8 @@ var kawr = (function () {
 		return "https://www.khanacademy.org/cs/i/" + id;
 	}
 	function widgetBanner(where, you, debug) {
-		var box = document.getElementById(where);
+		you.kaid_ = String(you.kaid_ || you.kaid || "").replace(/^kaid_?/, "");
+		var box = document.getElementById(where) || document.querySelector(where);
 		box.innerHTML = widgetHTML;
 		var banner = box.querySelector(".kawr-banner");
 		var canvas = box.querySelector(".kawr-canvas");
@@ -133,27 +133,20 @@ var kawr = (function () {
 		}
 		var ring = list.map(m => m.i).join(" ").split(" ");
 		var mine = (me.i || "").split(" ");
-		var here = mine.includes(String(you.i)) ? String(you.i) : mine[0];
-		var spot = ring.indexOf(here);
-		var after = spot + 1;
-		var before = spot - 1;
+		var here = mine.includes(String(you.i)) ? [String(you.i)] : mine;
+		var after = ring.indexOf(here.at(-1)) + 1;
+		var before = ring.indexOf(here[0]) - 1;
 		if (after >= ring.length) {
 			after = 0;
 		}
 		if (before < 0) {
 			before = ring.length - 1;
 		}
-		var nobody = ring.length < 2;
-		if (!nobody) {
-			next.href = ringLink(ring[after]);
-			prev.href = ringLink(ring[before]);
-		}
-		if (note || nobody) {
-			box.querySelector(".kawr-orange").className += " kawr-off";
-		}
+		next.href = ringLink(ring[after]);
+		prev.href = ringLink(ring[before]);
 		input.oninput = function () {
 			menu.innerHTML = "";
-			var typed = input.value.trim().toLowerCase().replace("kaid_", "");
+			var typed = input.value.trim().toLowerCase().replace(/^kaid_?(?=\d)/, "");
 			for (var m of list) {
 				var words = [m.k, m.u, m.n].join(" ").toLowerCase();
 				if (typed && words.includes(typed)) {
