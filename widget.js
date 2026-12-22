@@ -26,6 +26,7 @@ var kawr = (function () {
 		.kawr-hit{display:block;padding:0 6px;color:#0a2a66;font-size:10px;line-height:17px;text-decoration:none;white-space:nowrap}
 		.kawr-hit:hover{background:#e3eef7}
 		.kawr-orange .kawr-btn:hover{background:#fff;color:#e8830c} .kawr-blue .kawr-btn:hover{background:#005a88} .kawr-green .kawr-btn:hover{background:#fff;color:#14bf96}
+		.kawr-off .kawr-btn{background:#fff;color:#e8830c} .kawr-off .kawr-btn:hover{background:#e8830c;color:#fff}
 	}
 </style>
 <div class="kawr-banner">
@@ -144,6 +145,9 @@ var kawr = (function () {
 		}
 		next.href = ringLink(ring[after]);
 		prev.href = ringLink(ring[before]);
+		if (note) {
+			box.querySelector(".kawr-orange").className += " kawr-off";
+		}
 		input.oninput = function () {
 			menu.innerHTML = "";
 			var typed = input.value.trim().toLowerCase().replace(/^kaid_?(?=\d)/, "");
