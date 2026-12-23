@@ -12,7 +12,7 @@ KAWR: Exclusive webring for Khan Academy Computer Programming
 ## Ways to join
   1. Comment the program(s) you would like added to me on [my Khan Academy profile](https://khanacademy.org/profile/x7f) (closed by January 7th, 27)
   2. Put the widget into a [new webpage](https://khanacademy.org/cs/new/webpage) program and save (create a recent program with it) (closed by same date ^)
-  3. Submit a pull request to this repo adding your line to members.js (documentation for that to come, but it isn't too hard to figure out)
+  3. Submit a pull request to this repo adding your line to members.js (documentation for that to come, but it isn't too hard to figure out, please use unicode escapes)
 Note: feel free to submit a pull request to edit your entry(s) after you have been inducted!
 
 <br>
@@ -90,7 +90,7 @@ kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u:
 ## Credits to: 
 - The Khan Academy Computer Programming community; to the platform and amazing people that got me, at the so very least, thus far with programming
 - MDN web docs
-- [KhanAcademy.org](https//khanacademy.org) Avatars and backgrounds, certain stylistic choices, old profile page code and colors.
+- [KhanAcademy.org](https://khanacademy.org) Avatars and backgrounds, certain stylistic choices, old profile page code and colors.
 - !!AI disclosure and credit!! nickname font formula (manages the size of text so that it fits in the window), avatar url path shortcutting, converting backgrounds to b64, code formatting, minor writing when rewriting some of my logic exclusively for error removal
   
   
