@@ -14,13 +14,13 @@ It is a way for members of the Khan Academy (KA) computer programming Community 
 
 ## How it works 
 
-You add the KAWR widget to a KA webpage that you would consider a homepage for your profile. The widget provides your webpage with arrows that allow anyone visiting your webpage to easily jump from your webpage to the next KAWR member's KA webpage.
+You add the KAWR widget to a KA webpage that you would consider a homepage for your profile. The widget provides your webpage with arrows and a search feature that allows anyone visiting your webpage to easily jump from your webpage to the next KAWR member's KA webpage.
 
 After you add the widget, you can leave updates on your homepage and people from the community will likely come across it as they browse the webring!
 
 ### What does it mean to be a member?
 
-A member of the KAWR is someone who is listed in the member.js. It allows other KAWR members to link to your KAWR webpage on Khan Academy.
+A member of the KAWR is someone who is listed in the `members.js`. It allows other KAWR members' homepages to link to your KAWR homepage on Khan Academy.
 
 ### How do you become a member?
 
