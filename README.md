@@ -88,8 +88,8 @@ kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u:
 ### Note:
   It is possible to customize the widget using css in a style tag on your page as long as you accurately reference the names of the widget's classes <br>
   It is also possible enter a kaid into the object with "kaid_" still appended to the front, such as `{kaid_: "kaid_350912228839372886095743"}`<br>
-  If you are not listed in the list yet or you have not entered your kaid correctly the arrows will normally appear like this <img src="https://github.com/m1m1su/kawr/blob/main/unlisted.png" width="50"><br>
-  If you are listed and your kaid is right, it will display like this <img src="https://github.com/m1m1su/kawr/blob/main/listed.png" width="50">
+  If you are not listed in the list yet or you have not entered your kaid correctly the arrows will normally appear like this <img src="https://github.com/m1m1su/kawr/blob/main/unlisted.png" width="30"><br>
+  If you are listed and your kaid is right, it will display like this <img src="https://github.com/m1m1su/kawr/blob/main/listed.png" width="30">
 
 ## Credits to: 
 - The Khan Academy Computer Programming community; to the platform and amazing people that got me, at the so very least, thus far with programming
