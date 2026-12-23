@@ -1,10 +1,11 @@
 # Khan Academy Web Ring 
 KAWR: Exclusive webring for Khan Academy Computer Programming
 
+## Table of contents:
+- [Ways to join](#ways-to-join)
+- [Documentation](#documentation)
+- [Credits](#credits-to)
 
-
-
-[TOC]
 
 ## Ways to join
   1. Comment the program(s) you would like added to me on [my Khan Academy profile](https://khanacademy.org/profile/x7f) (closed by January 7th, 27)
@@ -79,7 +80,7 @@ kawr("webr", { kaid_: "", i: "", u: "", n: "", av: "", bg: "" }, true);
 kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u: "x7f", n: "mimisuke", av: "cute-CharacterCatGirl", bg: "cosmos" }, true);
 ```
 
-## Credits: 
+## Credits to: 
   The Khan Academy Computer Programming community; to the platform and amazing people that got me, at the so very least, thus far with programming
   [KhanAcademy.org](https//khanacademy.org) Avatars and backgrounds, certain stylistic choices, old profile page code and colors.
   !!AI disclosure and credit!! nickname font formula (manages the size of text so that it fits in the window), avatar url path shortcutting, converting backgrounds to b64, code formatting, minor writing when rewriting some of my logic exclusively for error removal
