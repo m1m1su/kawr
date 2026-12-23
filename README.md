@@ -8,10 +8,31 @@ KAWR: Exclusive webring for Khan Academy Computer Programming
 - [Documentation](#documentation)
 - [Credits](#credits-to)
 
+## What this is
+
+It is a way for members of the Khan Academy (KA) computer programming Community to stay connected to their buds and help others more easily stay up-to-date on what's happening ON Khan Academy. 
+
+## How it works 
+
+You add the KAWR widget to a KA webpage that you would consider a homepage for your profile. The widget provides your webpage with arrows that allow anyone visiting your webpage to easily jump from your webpage to the next KAWR member's KA webpage.
+
+After you add the widget, you can leave updates on your homepage and people from the community will likely come across it as they browse the webring!
+
+What does it mean to be a member?
+
+A member of the KAWR is someone who is listed in the member.js. It allows other KAWR members to link to your KAWR webpage on Khan Academy.
+
+How do you become a member?
+
+See [this](#ways-to-join).
+
+What if I want to have a KAWR project on Khan Academy that isn't a webpage (for example, a p.js or Python program)?
+
+Although you can only add the widget to a webpage, you *can* still be a part of the KAWR even if you don't want to use a webpage as your homepage.  Please be kind to place another member's KAWR link manually somewhere conspicuous in you code. It is slightly inconvenient; if you need any help understanding this, just contact me, either here on GitHub or on my Khan Academy.
 
 ## Ways to join
 - Comment the program(s) you would like added to me on [my Khan Academy profile](https://khanacademy.org/profile/x7f) (closed by January 7th, 27)
-- Put the widget into a [new webpage](https://khanacademy.org/cs/new/webpage) program and save (create a recent program with it) (closed by same date ^)
+- Put the [widget]() into a [new webpage](https://khanacademy.org/cs/new/webpage) program and save (create a recent program with it) (closed by same date ^)
 - Submit a pull request to this repo adding your line to members.js (documentation for that to come, but it isn't too hard to figure out, please use unicode escapes)
 Note: feel free to submit a pull request to edit your entry(s) after you have been inducted!
 
