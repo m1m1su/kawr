@@ -10,7 +10,7 @@ KAWR: Exclusive webring for Khan Academy Computer Programming
 
 ## What this is
 
-It is a way for members of the Khan Academy (KA) computer programming Community to stay connected to their buds and help others more easily stay up-to-date on what's happening ON Khan Academy. 
+It is a tool to help keep members of the Khan Academy (KA) computer programming Community to stay connected to their buds and help others more easily stay up-to-date on what's happening ON Khan Academy. 
 
 ## How it works 
 
