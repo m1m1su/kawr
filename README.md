@@ -13,8 +13,9 @@ KAWR: Exclusive webring for Khan Academy Computer Programming
   3. Submit a pull request to this repo adding your line to members.js (documentation for that to come, but it isn't too hard to figure out)
 Note: feel free to submit a pull request to edit your entry(s) after you have been inducted!
 
-## Documentation
+<br>
 
+## Documentation
 ```js
 kawr(element, {object}, debug);
 ```
@@ -24,9 +25,7 @@ kawr(element, {object}, debug);
 &emsp;See [valid object properties](#valid-object-keys-and-their-values)
 ### debug (optional)
 &emsp;true or false, displays your kaid's associated data stored in the members' list  
-
-
-
+<br>
 ### Valid object keys and their values:
 ```
 kaid_   your kaid, in quotes 
@@ -80,6 +79,8 @@ kawr("webr", { kaid_: "", i: "", u: "", n: "", av: "", bg: "" }, true);
 ```js
 kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u: "x7f", n: "mimisuke", av: "cute-CharacterCatGirl", bg: "cosmos" }, true);
 ```
+
+<br>
 
 ## Credits to: 
   The Khan Academy Computer Programming community; to the platform and amazing people that got me, at the so very least, thus far with programming
