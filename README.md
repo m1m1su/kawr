@@ -1,7 +1,7 @@
 # Khan Academy Web Ring 
 KAWR: Exclusive webring for Khan Academy Computer Programming
 
-<figure><img src="https://github.com/m1m1su/kawr/blob/main/screenyofwidget.png" alt="screenshot of the widget"><figcaption> ^ The webring's widget on a Khan Academy page</figcaption></figure>
+<figure><img src="https://github.com/m1m1su/kawr/blob/main/screenyofwidget.png" alt="screenshot of the widget"><figcaption> ^ The webring's widget within Khan Academy page</figcaption></figure>
 
 ### Table of contents:
 - [Ways to join](#ways-to-join)
