@@ -69,9 +69,11 @@ questionmark
 cute-CharacterBoy cute-CharacterCatGirl cute-CharacterHornGirl cute-CharacterPinkGirl cute-CharacterPrincessGirl cute-EnemyBug
 ```
 ### Little starter to copy from:
+HTML:
 ```HTML
 <div id="webr"></div>
 ```
+JS:
 ```js
 kawr("webr", { kaid_: "", i: "", u: "", n: "", av: "", bg: "" }, true);
 ```
