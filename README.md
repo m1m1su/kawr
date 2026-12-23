@@ -34,7 +34,7 @@ Although you can only add the widget to a webpage, you *can* still be a part of 
 - Comment the program(s) you would like added to me on [my Khan Academy profile](https://khanacademy.org/profile/x7f) (closed by January 7th, 27)
 - Put the [widget]() into a [new webpage](https://khanacademy.org/cs/new/webpage) program and save (create a recent program with it) (closed by same date ^)
 - Submit a pull request to this repo adding your line to members.js (documentation for that to come, but it isn't too hard to figure out, please use unicode escapes)
-Note: feel free to submit a pull request to edit your entry(s) after you have been inducted!
+Note: feel free to submit a pull request to edit your entry/entries after you have been inducted!
 
 <br>
 
