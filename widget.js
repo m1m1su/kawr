@@ -110,8 +110,14 @@ var kawr = (function () {
 		}
 		var av = you.av || "questionmark";
 		var editor = "https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/";
-		if (av.startsWith("cute-")) {
+		if (av.includes("/")) {
+			avatar.src = av;
+		} else if (av.startsWith("cute-")) {
 			avatar.src = editor + "cute/" + av.slice(5) + ".png";
+		} else if (av.startsWith("creature-")) {
+			avatar.src = editor + "creatures/" + av.slice(9) + ".png";
+		} else if (av.startsWith("ohnoes-")) {
+			avatar.src = "https://cdn.kastatic.org/images/" + av + ".png";
 		} else {
 			avatar.src = "https://cdn.kastatic.org/images/avatars/svg/" + av + ".svg";
 			avatar.onerror = function () {
