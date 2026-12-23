@@ -19,11 +19,11 @@ Note: feel free to submit a pull request to edit your entry(s) after you have be
 kawr(element, {object}, debug);
 ```
 ### element 
-  Can be an id or class name (the first element with that class name [querySelector])
+&emsp;Can be an id or class name (the first element with that class name [querySelector])
 ### {object}
-  See [valid object properties](#valid-object-keys-and-their-values)
+&emsp;See [valid object properties](#valid-object-keys-and-their-values)
 ### debug (optional)
- true or false, displays your kaid's associated data stored in the members' list  
+&emsp;true or false, displays your kaid's associated data stored in the members' list  
 
 
 ### Valid object keys and their values:
