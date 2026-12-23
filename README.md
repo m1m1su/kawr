@@ -80,11 +80,11 @@ JS:
 ```js
 kawr("webr", { kaid_: "", i: "", u: "", n: "", av: "", bg: "" }, true);
 ```
+^ put this part inside of a `<script>` tag
 ### Completed example (js part only):
 ```js
 kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u: "x7f", n: "mimisuke", av: "cute-CharacterCatGirl", bg: "cosmos" }, true);
 ```
-^ put this inside of a `<script>` tag
 ### Note:
   It is possible to customize the widget using css in a style tag on your page as long as you accurately reference the names of the widget's classes <br>
   It is also possible enter a kaid into the object with "kaid_" still appended to the front, such as `{kaid_: "kaid_350912228839372886095743"}`
