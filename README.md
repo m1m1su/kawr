@@ -28,8 +28,8 @@ kawr(element, {object}, debug);
 <br>
 ### Valid object keys and their values:
 ```
-kaid_   your kaid, in quotes 
-i       program id, in quotes (p in front = Python)
+kaid_   your kaid, in quotes *required (you can get this from the back of your link when you navigate to your projects under your KA profile. You should see a link in the top like khanacademy.org/profile/kaid_[here is where your kaid will be]/projects)
+i       program id, in quotes (append p in front of the number if your program is a python program) *required if you have more than 1 program listed (find the id on the back of the url of the page that you are on)
 u       your username
 n       your nickname
 bg      blue green magenta photon-one photon-two cosmos, any CSS color, or a picture address from Khan Academy
