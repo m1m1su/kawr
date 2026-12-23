@@ -84,7 +84,7 @@ kawr("webr", { kaid_: "", i: "", u: "", n: "", av: "", bg: "" }, true);
 kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u: "x7f", n: "mimisuke", av: "cute-CharacterCatGirl", bg: "cosmos" }, true);
 ```
 ### Note:
-  It is possible to customize the widget using css in a script tag on your page as long as you accurately reference the names of the widget's classes
+  It is possible to customize the widget using css in a style tag on your page as long as you accurately reference the names of the widget's classes
 <br>
 
 ## Credits to: 
