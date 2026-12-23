@@ -1,6 +1,8 @@
 # Khan Academy Web Ring 
 KAWR: Exclusive webring for Khan Academy Computer Programming
 
+<figure><img src="https://github.com/m1m1su/kawr/blob/main/screenyofwidget.png" alt="The beautiful MDN logo."><figcaption>The webring's widget on a Khan Academy page</figcaption></figure>
+
 ### Table of contents:
 - [Ways to join](#ways-to-join)
 - [Documentation](#documentation)
@@ -81,7 +83,8 @@ kawr("webr", { kaid_: "", i: "", u: "", n: "", av: "", bg: "" }, true);
 ```js
 kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u: "x7f", n: "mimisuke", av: "cute-CharacterCatGirl", bg: "cosmos" }, true);
 ```
-
+### Note:
+  It is possible to customize the widget using css in a script tag on your page as long as you accurately reference the names of the widget's classes
 <br>
 
 ## Credits to: 
