@@ -73,6 +73,7 @@ cute-CharacterBoy cute-CharacterCatGirl cute-CharacterHornGirl cute-CharacterPin
 ### Little starter to copy from:
 HTML:
 ```HTML
+<script src="https://cdn.jsdelivr.net/gh/m1m1su/kawr@main/widget.js"></script>
 <div id="webr"></div>
 ```
 JS:
