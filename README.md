@@ -18,15 +18,15 @@ You add the KAWR widget to a KA webpage that you would consider a homepage for y
 
 After you add the widget, you can leave updates on your homepage and people from the community will likely come across it as they browse the webring!
 
-What does it mean to be a member?
+### What does it mean to be a member?
 
 A member of the KAWR is someone who is listed in the member.js. It allows other KAWR members to link to your KAWR webpage on Khan Academy.
 
-How do you become a member?
+### How do you become a member?
 
 See [this](#ways-to-join).
 
-What if I want to have a KAWR project on Khan Academy that isn't a webpage (for example, a p.js or Python program)?
+### What if I want to have a KAWR project on Khan Academy that isn't a webpage (for example, a p.js or Python program)?
 
 Although you can only add the widget to a webpage, you *can* still be a part of the KAWR even if you don't want to use a webpage as your homepage.  Please be kind to place another member's KAWR link manually somewhere conspicuous in you code. It is slightly inconvenient; if you need any help understanding this, just contact me, either here on GitHub or on my Khan Academy.
 
