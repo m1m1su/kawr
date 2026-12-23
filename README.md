@@ -1,7 +1,7 @@
 # Khan Academy Web Ring 
 KAWR: Exclusive webring for Khan Academy Computer Programming
 
-## Table of contents:
+### Table of contents:
 - [Ways to join](#ways-to-join)
 - [Documentation](#documentation)
 - [Credits](#credits-to)
