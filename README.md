@@ -28,7 +28,7 @@ See [this](#ways-to-join).
 
 ### What if I want to have a KAWR project on Khan Academy that isn't a webpage (for example, a p.js or Python program)?
 
-Although you can only add the widget to a webpage, you *can* still be a part of the KAWR even if you don't want to use a webpage as your homepage.  Please be kind to place another member's KAWR link manually somewhere conspicuous in you code. It is slightly inconvenient; if you need any help understanding this, just contact me, either here on GitHub or on my Khan Academy.
+Although you can only add the widget to a webpage, you *can* still be a part of the KAWR even if you don't want to use a webpage as your homepage.  Please be kind to place another member's KAWR link manually somewhere conspicuous in you code. It is slightly inconvenient for anyone browsing the webring; if you need any help understanding this, just contact me, either here on GitHub or on my Khan Academy.
 
 ## Ways to join
 - Comment the program(s) you would like added to me on [my Khan Academy profile](https://khanacademy.org/profile/x7f) (closed by January 7th, 27)
