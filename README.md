@@ -1,7 +1,7 @@
 # Khan Academy Web Ring 
 KAWR: Exclusive webring for Khan Academy Computer Programming
 
-<figure><img src="https://github.com/m1m1su/kawr/blob/main/screenyofwidget.png" alt="The beautiful MDN logo."><figcaption> ^ The webring's widget on a Khan Academy page</figcaption></figure>
+<figure><img src="https://github.com/m1m1su/kawr/blob/main/screenyofwidget.png" alt="screenshot of the widget"><figcaption> ^ The webring's widget on a Khan Academy page</figcaption></figure>
 
 ### Table of contents:
 - [Ways to join](#ways-to-join)
@@ -89,6 +89,7 @@ kawr("hihihihih", { kaid_: "350912228839372886095743", i: "5904571125579776", u:
 
 ## Credits to: 
 - The Khan Academy Computer Programming community; to the platform and amazing people that got me, at the so very least, thus far with programming
+- MDN web docs
 - [KhanAcademy.org](https//khanacademy.org) Avatars and backgrounds, certain stylistic choices, old profile page code and colors.
 - !!AI disclosure and credit!! nickname font formula (manages the size of text so that it fits in the window), avatar url path shortcutting, converting backgrounds to b64, code formatting, minor writing when rewriting some of my logic exclusively for error removal
   
